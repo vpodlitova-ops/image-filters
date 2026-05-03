@@ -1,0 +1,9 @@
+add_executable(
+    image_processor
+    image_processor.cpp
+    bmp.cpp
+    filters.cpp
+    image.cpp
+    parser.cpp
+    pipeline.cpp
+)
